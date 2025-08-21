@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Roaring Fork Valley Ventures</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap JS Bundle (for components like modals, dropdowns, etc.) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+    .font-primary { font-family: 'Montserrat', sans-serif; }
+    .text-brand-blue { color: #003366; }
+    .bg-brand-blue { background-color: #003366; }
+  </style>
+</head>
+
+<body class="font-primary bg-white text-gray-800">
+
+<!-- Navbar -->
+<header class="absolute top-0 left-0 w-full z-50">
+  <div class="container mx-auto px-6 flex justify-between items-center py-6">
+    
+    <!-- Logo -->
+    <div class="text-white font-bold text-2xl tracking-wide">
+      RFV Ventures
+    </div>
+
+    <!-- Center Nav Links -->
+    <nav class="hidden lg:flex space-x-8 text-white font-medium">
+      <a href="#properties" class="relative group">
+        OUR PROPERTIES
+        <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
+      </a>
+      <a href="#buyers" class="relative group">
+        BUYERS
+        <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
+      </a>
+      <a href="#sellers" class="relative group">
+        SELLERS
+        <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
+      </a>
+      <a href="#offices" class="relative group">
+        OFFICES
+        <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
+      </a>
+      <a href="#about" class="relative group">
+        ABOUT US
+        <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
+      </a>
+      <a href="#contact" class="relative group">
+        CONTACT US
+        <span class="absolute left-0 -bottom-1 w-0 h-0.5 bg-cyan-400 transition-all group-hover:w-full"></span>
+      </a>
+    </nav>
+
+    <!-- Right Side: Mobile Menu -->
+    <div class="lg:hidden text-white">
+      <button id="menu-btn" class="flex items-center space-x-2">
+        <span class="uppercase text-sm">Menu</span>
+        <!-- Hamburger Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Firm Overview Banner -->
+<section class="relative bg-[#003057] text-white">
+  <!-- Background Image with Overlay -->
+  <div class="absolute inset-0">
+    <img src="images/bg.webp" 
+         alt="Mountain Real Estate" 
+         class="w-full h-full object-cover opacity-40">
+    <div class="absolute inset-0 bg-[#003057]/50"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="relative container mx-auto px-6 py-40 text-center animate__animated animate__fadeInUp">
+    <h2 class="text-4xl md:text-5xl font-bold mb-8 tracking-wide">Firm Overview</h2>
+    <p class="max-w-4xl mx-auto text-lg md:text-xl leading-relaxed text-gray-200 mb-6">
+      <span class="font-semibold text-cyan-400">Roaring Fork Valley Ventures, LLC (RFVV)</span> was created by 
+      <b>Patrick Smith</b> (WestPac Communities) and <b>Fred Fellows</b> (Basalt Capital). Both have deep ties to Aspen/Snowmass — 
+      not only as investors but as community participants. Their work reflects a commitment to the valley’s values 
+      and long-term stewardship. <span class="font-semibold text-cyan-400">Joe Polise</span> (Bluewater Build) brings 
+      $20 billion of construction management experience.
+    </p>
+    <p class="max-w-4xl mx-auto text-lg md:text-xl leading-relaxed text-gray-200">
+      Together, they offer more than <span class="font-semibold">100 years of combined experience</span> across nearly every 
+      real estate asset class — supported by a seasoned team in acquisitions, finance, construction, and property management.
+    </p>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="py-20" style="background-color: rgb(255, 255, 255);">
+  <div class="container mx-auto px-6 lg:px-12 flex flex-col md:flex-row items-center gap-12">
+    
+    <!-- Left: Text -->
+    <div class="md:w-1/2 animate__animated animate__fadeInLeft">
+      <h2 class="text-3xl md:text-4xl font-bold text-brand-blue mb-6">About RFV Ventures</h2>
+      
+      <h3 class="text-2xl font-semibold text-accent-blue mb-3">RFV Ventures</h3>
+      <p class="text-gray-cool mb-6 leading-relaxed">
+        RFV Ventures is a collaboration of talent, experience and resources by like-minded visionaries 
+        with complementary expertise in commercial real estate.
+      </p>
+      
+      <h3 class="text-2xl font-semibold text-accent-blue mb-3">Basalt Capital</h3>
+      <p class="text-gray-cool mb-6 leading-relaxed">
+        Basalt Capital LLC (“BC”) is a private investment company owned by Frederick L. Fellows. 
+        BC has spent the last thirty years in commercial real estate, leveraging unique expertise in complex transactions.
+      </p>
+      
+      <p class="text-gray-cool mb-4 leading-relaxed">
+        We leverage our structured finance expertise in acquiring distressed commercial real estate and 
+        commercial mortgage-backed securities.
+      </p>
+      
+      <p class="text-gray-cool leading-relaxed">
+        Basalt empowers research, technology, and risk management systems to support their foremost 
+        objective of <span class="font-semibold text-cyan-blue">capital preservation</span>.
+      </p>
+    </div>
+    
+    <!-- Right: Image -->
+    <div class="md:w-1/2 animate__animated animate__fadeInRight">
+      <img src="images/banner.webp" 
+           alt="Commercial Real Estate" 
+           class="rounded-lg shadow-lg">
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Aspen Roots -->
+<section class="bg-gray-50 py-16">
+  <div class="container mx-auto px-4 md:w-3/4">
+    <h2 class="text-3xl font-bold text-brand-blue mb-6">Aspen/Snowmass Roots</h2>
+    
+    <ul class="space-y-4 list-none">
+      <li class="flex items-start">
+        <span class="text-cyan-blue text-xl mr-3">•</span>
+        <p class="text-gray-700 leading-relaxed">
+          Patrick Smith has owned property, invested, and spent decades engaged with the Aspen/Snowmass community. 
+          His familiarity with the region’s character, history, and development expectations comes from long experience in the valley.
+        </p>
+      </li>
+
+      <li class="flex items-start">
+        <span class="text-cyan-blue text-xl mr-3">•</span>
+        <p class="text-gray-700 leading-relaxed">
+          Fred Fellows lives in the Roaring Fork Valley and has spent forty years in the CRE capital markets. 
+          He has been active as an investor, advisor, developer, investor and portfolio manager. 
+          Through Basalt Capital, he has participated in local residential and land development projects.
+        </p>
+      </li>
+
+      <li class="flex items-start">
+        <span class="text-cyan-blue text-xl mr-3">•</span>
+        <p class="text-gray-700 leading-relaxed">
+          Their collaboration endeavors to deliver significant risk-adjusted returns by leveraging expertise, 
+          research, technology and a curated vision to create bespoke and legacy CRE investments.
+        </p>
+      </li>
+
+      <li class="flex items-start">
+        <span class="text-cyan-blue text-xl mr-3">•</span>
+        <p class="text-gray-700 leading-relaxed">
+          RFVV is a commitment to the place they call home and to curating community centric lifestyles 
+          within each development’s objectives.
+        </p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- Track Record of Experience -->
+<section class="bg-white py-20">
+  <div class="container mx-auto px-6 lg:px-12">
+    
+    <!-- Section Title -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-brand-blue mb-6">Track Record of Experience</h2>
+      <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+        RFVV builds on the decades of execution and case studies of both WestPac Communities and Basalt Capital. 
+        Their experience spans multifamily, student housing, hospitality, senior living, residential land, 
+        and commercial real estate.
+      </p>
+    </div>
+
+    <!-- Grid Layout -->
+    <div class="grid md:grid-cols-2 gap-10">
+      
+      <!-- Aspen/Snowmass Projects -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold text-accent-blue mb-4">Aspen/Snowmass Projects</h3>
+        <ul class="space-y-3 list-disc list-inside text-gray-700 hover:bg-light-blue">
+          <li><span class="font-bold">The Little Nell – Aspen, CO:</span> Flagship five-star, five-diamond luxury hotel. Involvement included financing, development, and operational structuring.</li>
+          <li><span class="font-bold">Snowmass Base Village – Snowmass, CO:</span> Largest mountain resort development in Snowmass history, over 1M sq ft of residential, hospitality, and commercial space.</li>
+          <li><span class="font-bold">Snowmass Area Investments:</span> Patrick Smith has owned and invested in Snowmass real estate for decades.</li>
+          <li><span class="font-bold">Basalt Capital Projects:</span> Fred Fellows led residential and land development projects across the Roaring Fork Valley.</li>
+          <li><span class="font-bold">Hospitality & Resort Experience:</span> WestPac executed lifestyle resort and hotel projects in Colorado mountain markets.</li>
+        </ul>
+      </div>
+
+      <!-- Student Housing -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold text-accent-blue mb-4">Student Housing & Multifamily</h3>
+        <ul class="space-y-3 list-disc list-inside text-gray-700">
+          <li><span class="font-bold">Valencia Apartments – San Luis Obispo, CA:</span> $4.8M purchase, $2M improvements, NOI ~$3M annually, supporting $30M in debt.</li>
+          <li><span class="font-bold">Murray Street Station – San Luis Obispo, CA:</span> Acquired $3.6M, sold $8.25M, 32% IRR.</li>
+          <li><span class="font-bold">National Student Housing Portfolio:</span> 70,000+ student housing beds developed or managed nationwide.</li>
+        </ul>
+      </div>
+
+      <!-- Hospitality -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold text-accent-blue mb-4">Hospitality & Hotels (Beyond Aspen)</h3>
+        <ul class="space-y-3 list-disc list-inside text-gray-700">
+          <li>Developed and repositioned multiple hotel projects in resort and urban markets.</li>
+          <li>Portfolio includes lifestyle properties in Hawaii, Colorado, Arizona, and California.</li>
+        </ul>
+      </div>
+
+      <!-- Residential -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold text-accent-blue mb-4">Residential & Master-Planned Communities</h3>
+        <ul class="space-y-3 list-disc list-inside text-gray-700">
+          <li><span class="font-bold">Rio Rancho, NM:</span> 3,400 homes developed in master-planned communities.</li>
+          <li><span class="font-bold">Albuquerque, NM:</span> Built and sold 1,428-lot subdivision.</li>
+          <li><span class="font-bold">Colorado:</span> Completed development of an 890-lot residential project.</li>
+          <li>Expertise in land planning, entitlements, and infrastructure delivery.</li>
+        </ul>
+      </div>
+
+      <!-- Commercial -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold text-accent-blue mb-4">Commercial & Mixed-Use</h3>
+        <ul class="space-y-3 list-disc list-inside text-gray-700">
+          <li>Developed medical offices, retail centers, and mixed-use projects in CA, AZ, and CO.</li>
+          <li>Structured for long-term tenant stability and performance.</li>
+        </ul>
+      </div>
+
+      <!-- Current Portfolio -->
+      <div class="p-6 bg-gray-50 rounded-xl shadow hover:shadow-lg transition">
+        <h3 class="text-2xl font-semibold text-accent-blue mb-4">Current Portfolio & Scale</h3>
+        <ul class="space-y-3 list-disc list-inside text-gray-700">
+          <li>$7B+ cumulative development, investment, and management activity.</li>
+          <li>~$1.15B assets under control today.</li>
+          <li>Experience across all major real estate asset classes.</li>
+          <li>Proven institutional investor, lender, and family office relationships.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="container py-5">
+  <div class="row">
+
+      <!-- Section Title -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl font-bold text-brand-blue mb-6">The Team</h2>
+      <p class="mt-4 text-gray-600 max-w-3xl mx-auto">
+        RFVV is led by Patrick Smith and Fred Fellows, supported by an established group of professionals:
+      </p>
+    </div>
+    <!-- Patrick Smith -->
+    <div class="col-sm-6 col-lg-4 my-3">
+      <div class="box shadow-sm p-4 text-center">
+        <div class="image-wrapper mb-3">
+          <img class="img-fluid" src="images/logo.png" alt="Patrick Smith" />
+        </div>
+        <div class="box-desc">
+          <h5>Patrick Smith</h5>
+          <p class="text-white">Principal</p>
+          <small>
+            Licensed contractor, architect, and broker; founder of WestPac Communities. 
+            50 years of development and operating experience.
+          </small>
+        </div>
+        	<ul class="social mt-4">
+					<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+					<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+					<li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+				</ul>
+      </div>
+    </div>
+
+    <!-- Fred Fellows -->
+    <div class="col-sm-6 col-lg-4 my-3">
+      <div class="box shadow-sm p-4 text-center">
+        <div class="image-wrapper mb-3">
+          <img class="img-fluid" src="images/logo.png" alt="Fred Fellows" />
+        </div>
+        <div class="box-desc">
+          <h5>Fred Fellows</h5>
+          <p class="text-white">Principal</p>
+          <small>
+            Founder of Basalt Capital; expert in structuring, equity raising, and partnerships. 
+            Active investor and resident of Roaring Fork Valley.
+          </small>
+        </div>
+        	<ul class="social mt-4">
+					<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+					<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+					<li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+				</ul>
+      </div>
+    </div>
+
+    <!-- Finance & Acquisitions -->
+    <div class="col-sm-6 col-lg-4 my-3">
+      <div class="box shadow-sm p-4 text-center">
+        <div class="image-wrapper mb-3">
+          <img class="img-fluid" src="images/logo.png" alt="Finance & Acquisitions" />
+        </div>
+        <div class="box-desc">
+          <h5>Finance & Acquisitions</h5>
+          <p class="text-white">Core Team</p>
+          <small>
+            Underwritten and closed billions in transactions. 
+            Deep experience in debt/equity structuring and institutional partnerships.
+          </small>
+        </div>
+        	<ul class="social mt-4">
+					<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+					<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+					<li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+				</ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Second Row: 2 Columns Centered -->
+  <div class="row justify-content-center mt-4">
+    <!-- Development & Construction -->
+    <div class="col-sm-6 col-lg-4 my-3">
+      <div class="box shadow-sm p-4 text-center">
+        <div class="image-wrapper mb-3">
+          <img class="img-fluid" src="images/logo.png" alt="Development & Construction" />
+        </div>
+        <div class="box-desc">
+          <h5>Development & Construction</h5>
+          <p class="text-white">Management</p>
+          <small>
+            In-house team for entitlements, design, and construction oversight. 
+            Proven delivery across asset types with cost discipline.
+          </small>
+        </div>
+        	<ul class="social mt-4">
+					<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+					<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+					<li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+				</ul>
+      </div>
+    </div>
+
+    <!-- Asset & Property Management -->
+    <div class="col-sm-6 col-lg-4 my-3">
+      <div class="box shadow-sm p-4 text-center">
+        <div class="image-wrapper mb-3">
+          <img class="img-fluid" src="images/logo.png" alt="Asset & Property Management" />
+        </div>
+        <div class="box-desc">
+          <h5>Asset & Property Management</h5>
+          <p class="text-white">Operations</p>
+          <small>
+            Operators across multifamily, student housing, senior living, and hospitality. 
+            Focused on tenant satisfaction, efficiency, and long-term value.
+          </small>
+        </div>
+        	<ul class="social mt-4">
+					<li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+					<li><a href="#"><i class="fab fa-instagram"></i></a></li>
+					<li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+				</ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Footer note -->
+  <div class="row mt-5">
+    <div class="col text-center">
+      <p class="text-muted text-gray-600">
+        This team structure allows RFVV to operate at the intersection of local knowledge and institutional execution.
+      </p>
+    </div>
+  </div>
+</div>
+
+<!-- Scale Section -->
+<section class="mt-6 bg-[#003057] py-16 text-center text-white">
+  <div class="container mx-auto px-4">
+    <h2 class="text-3xl font-bold mb-12">Our Scale</h2>
+    
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Item 1 -->
+      <div class="p-6 bg-white/10 rounded-lg shadow-lg hover:bg-white/20 transition duration-300">
+        <p class="text-5xl font-bold text-white">$7B+</p>
+        <p class="mt-2">Cumulative Development & Investment</p>
+      </div>
+      
+      <!-- Item 2 -->
+      <div class="p-6 bg-white/10 rounded-lg shadow-lg hover:bg-white/20 transition duration-300">
+        <p class="text-5xl font-bold text-white">$1.15B</p>
+        <p class="mt-2">Assets Under Control</p>
+      </div>
+      
+      <!-- Item 3 -->
+      <div class="p-6 bg-white/10 rounded-lg shadow-lg hover:bg-white/20 transition duration-300">
+        <p class="text-5xl font-bold text-white">100+ yrs</p>
+        <p class="mt-2">Combined Experience</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Approach -->
+<section class="bg-gray-100 py-16">
+  <div class="container mx-auto px-4 md:w-10/12">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      
+      <!-- Text Content -->
+      <div>
+        <h2 class="text-3xl font-bold text-brand-blue mb-6">Our Approach</h2>
+        <p class="text-gray-700 leading-relaxed">
+          RFVV’s work in the Roaring Fork Valley will reflect a balance between financial strength and 
+          community sensitivity. With both principals having ties to Aspen/Snowmass, the firm approaches 
+          opportunities with a local mindset: long-term value creation, respect for community context, 
+          and careful stewardship of place.
+        </p>
+      </div>
+
+      <!-- Image Content -->
+      <div class="flex justify-center">
+        <img src="images/approach.jpg" alt="Our Approach" class="rounded-lg shadow-lg max-h-96 object-cover" />
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Closing / CTA -->
+  <section class="bg-brand-blue text-white py-20 text-center">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold mb-4">Rooted in Aspen/Snowmass. Active Nationwide.</h2>
+      <p class="max-w-2xl mx-auto mb-8">
+        RRoaring Fork Valley Ventures is not an outside group looking in, RFVV is a firm led by individuals with decades of national experience and direct roots in Aspen/Snowmass. Its principals have executed billions in real estate across the country while living and investing in the valley. That combination of scale, credibility, and local connection forms the foundation for future partnerships.
+      </p>
+      <a href="#contact" class="bg-white text-brand-blue px-6 py-3 rounded-lg font-semibold hover:bg-gray-200">
+        Get in Touch
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-200 py-8 text-center">
+    <p class="text-sm">&copy; 2025 Roaring Fork Valley Ventures, LLC. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
